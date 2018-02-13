@@ -1,4 +1,4 @@
-# Welcome to the ValEvasion wiki!
+# Welcome to the Val-Evasion wiki!
 
 ## Entity-Relationship
 
