@@ -1,3 +1,0 @@
-# Espaces de noms des fichiers statiques
-
-> Tout comme pour les gabarits, nous pourrions plus simplement placer nos fichiers statiques directement dans # ### ## # **polls/static** (au lieu de créer un sous-répertoire **polls**), mais ce serait une mauvaise idée. Django choisit le premier fichier statique trouvé correspondant au nom recherché, et si vous aviez un fichier de même nom dans une autre application, Django ne pourrait pas les distinguer. Nous devons pouvoir indiquer à Django le bon fichier et le moyen le plus simple de s’en assurer est d’utiliser les espaces de noms. C’est-à-dire en plaçant ces fichiers statiques dans un autre sous-répertoire nommé d’après l’application.
