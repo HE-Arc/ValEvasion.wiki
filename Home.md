@@ -1,7 +1,7 @@
 # Welcome to the Val-Evasion wiki!
 
 ## Entity-Relationship
-
+![entity-relationship-valevasion](https://user-images.githubusercontent.com/3956368/36150399-deadbc44-10c3-11e8-86b7-265cd71e80a1.PNG)
 ## Package we could use
 
 [Tags](https://github.com/alex/django-taggit/)
