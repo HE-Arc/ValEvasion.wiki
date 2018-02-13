@@ -7,3 +7,5 @@
 [Tags](https://github.com/alex/django-taggit/)
 
 [Drag and Drop](https://github.com/sigurdga/django-jquery-file-upload)
+
+[Traduction](https://docs.djangoproject.com/fr/2.0/topics/i18n/translation/)
