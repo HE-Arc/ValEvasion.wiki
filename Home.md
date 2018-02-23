@@ -11,3 +11,26 @@
 [Traduction](https://docs.djangoproject.com/fr/2.0/topics/i18n/translation/)
 
 [WYSIWYG Editor](http://django-tinymce.readthedocs.io/en/latest/)
+
+## Val-Evasion spécifications
+
+The manager wants to be able to edit some things easily 
+
+### Alterable
+- Schedule
+- Logo
+- Offers
+- country visited with photos
+- Partner
+
+She also wants some functionality
+
+### Functionnality
+- Post travels
+- Contact mail
+- Useful links
+- Comments
+
+### Warranty that must be displayed
+- Garantie de voyage
+- FSV (Fédération suisse de voyage)
